@@ -11,7 +11,7 @@ COPY package.json yarn.lock .yarnrc ./
 
 RUN yarn --prod --frozen-lockfile
 
-FROM octopusdeploy/dhi-node:${DHI_NODE_TAG}@sha256:ec4735f913e91c733bee00cf5274f5db4e7c6736cfd6ec704d105a6fbf39a918 AS production
+FROM octopusdeploy/dhi-node:${DHI_NODE_TAG}@sha256:d2d8b4a8cf9b669d1cdff930d1d3d0eebfbeb611458ec3132be2667bcc9ef274 AS production
 
 WORKDIR /app
 
